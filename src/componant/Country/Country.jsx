@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import './country.css'
 
-const Country = ({country}) => {
+const Country = ({country, handelVisitedCountris}) => {
     // console.log(country);
     const [Visited, setVisited] = useState(false)
 
@@ -19,6 +19,7 @@ const Country = ({country}) => {
 
     // system-3
     setVisited(!Visited)
+    handelVisitedCountris(country)
         
     }
     
